@@ -10,9 +10,9 @@ from io import BytesIO
 # ==========================================================
 
 st.set_page_config(
-    page_title="Exploración de Datos", page_icon="📊")
+    page_title="Explora los datos", page_icon="📊")
 
-st.sidebar.image("img/inEDA26.png", caption="Dr. Jesus Alvarado-Huayhuaz")
+st.sidebar.image("img/inEDA26.png", caption="Desiree Huaytalla")
 
 st.title("Ciencia de Datos")
 st.write("Analiza, limpia y visualiza tus datos.")
